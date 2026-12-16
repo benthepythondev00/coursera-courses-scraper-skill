@@ -1,0 +1,46 @@
+{
+  "actor": "benthepythondev/coursera-courses-scraper",
+  "actor_id": "ncvXbN4CAaicNc8kV",
+  "name": "coursera-courses-scraper",
+  "title": "Coursera Courses Scraper - Online Course Data",
+  "description": "Extract public Coursera catalog-card titles, URLs, providers and visible metadata. Preserve redirects; course descriptions stay null when absent.",
+  "categories": [
+    "BUSINESS",
+    "LEAD_GENERATION",
+    "AUTOMATION"
+  ],
+  "store_url": "https://apify.com/benthepythondev/coursera-courses-scraper",
+  "markdown_url": "https://apify.com/benthepythondev/coursera-courses-scraper.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/coursera-courses-scraper",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "title": "Actor Start",
+      "prices_usd": {
+        "FREE": 5e-05,
+        "BRONZE": 4.5e-05,
+        "SILVER": 4.25e-05,
+        "GOLD": 4e-05
+      }
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "title": "result",
+      "prices_usd": {
+        "FREE": 0.0025,
+        "BRONZE": 0.00225,
+        "SILVER": 0.002125,
+        "GOLD": 0.002
+      }
+    }
+  ],
+  "default_run_options": {
+    "memory_mbytes": 4096,
+    "timeout_secs": 3600
+  },
+  "stats": {
+    "total_runs": 149,
+    "total_users": 2
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~coursera-courses-scraper"
+}

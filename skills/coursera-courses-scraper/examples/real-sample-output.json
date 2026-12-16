@@ -1,0 +1,12 @@
+{
+  "source": "coursera-courses-scraper",
+  "kind": "courses",
+  "index": 1,
+  "title": "Google Data Analytics",
+  "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+  "description": null,
+  "company": "Google",
+  "card_metadata": "★ 4.8 (182K) · Beginner · Professional Certificate · 6 months",
+  "input_url": "https://www.coursera.org/courses?query=data%20science",
+  "source_url": "https://www.coursera.org/browse/data-science"
+}
